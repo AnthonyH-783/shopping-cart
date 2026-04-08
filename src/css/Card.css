@@ -1,0 +1,10 @@
+.product{
+    display: flex;
+    flex-direction: column;
+    min-height: 6rem;
+    min-width: 4rem;
+    border-radius: 6px;
+    padding: 1rem;
+    background-color: rgb(121, 1, 137);
+    color: rgb(255, 1, 170);
+}
